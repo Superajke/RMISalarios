@@ -1,0 +1,28 @@
+# Java build artifacts
+/build/
+/dist/
+/out/
+*.class
+*.jar
+*.war
+*.ear
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+.nb-gradle-properties
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+/.vscode/
